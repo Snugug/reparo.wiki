@@ -1,4 +1,4 @@
-[![Issue Label Style Guide](https://github.com/Snugug/reparo/wiki/labels.png)](https://github.com/Snugug/reparo/wiki/labels.png?4d69aa53-9ebd-46ac-88fd-9141c2b3baec)
+[![Issue Label Style Guide](https://github.com/Snugug/reparo/wiki/labels.png?ebc9fee2-0867-437a-99f5-7155b58eab45)](https://github.com/Snugug/reparo/wiki/labels.png)
 
 In order to improve organization and tracking of issues, the following labels should be used as described.
 
@@ -9,6 +9,7 @@ Section of the project that this issue belongs to.
 * `api`
 * `website`
 * `foo`
+* `bar`
 
 ## Problem
 
