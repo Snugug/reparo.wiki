@@ -8,6 +8,7 @@ Section of the project that this issue belongs to.
 
 * `api`
 * `website`
+* `cli`
 
 ## Problem
 
