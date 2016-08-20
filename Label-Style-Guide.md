@@ -6,7 +6,8 @@ In order to improve organization and tracking of issues, the following labels sh
 
 Section of the project that this issue belongs to.
 
-* `section`
+* `api`
+* `website`
 
 ## Problem
 
