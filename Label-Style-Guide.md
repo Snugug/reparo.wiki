@@ -1,17 +1,18 @@
-[![Issue Label Style Guide](https://github.com/Snugug/reparo/wiki/labels.png?19af4f3f-c338-4078-822a-89c2d8205e36)](https://github.com/Snugug/reparo/wiki/labels.png)
+[![Issue Label Style Guide](https://github.com/Snugug/reparo/wiki/labels.png?0f21209c-1a13-4313-9b10-72235bf29b39)](https://github.com/Snugug/reparo/wiki/labels.png)
 
 In order to improve organization and tracking of issues, the following labels should be used as described.
 
 ## Section
 
-Section of the project that this issue belongs to.
+Section of Reparo that this issue belongs to.
 
 * `api`
 * `website`
+* `cli`
 
 ## Problem
 
-Issues that make the product feel broken or prevent us from doing further work. High priority, especially if present in production.
+Issues that make Reparo feel broken or prevent us from doing further work. High priority, especially if present in production.
 
 * `blocked`
 * `blocker`
@@ -42,6 +43,7 @@ Issues that are necessary but less impactful for our users.
 * `cleanup`
 * `technical debt`
 * `experience debt`
+* `refactor`
 
 ## Feedback
 
