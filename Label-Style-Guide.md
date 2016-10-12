@@ -1,4 +1,4 @@
-[![Issue Label Style Guide](https://github.com/Snugug/reparo/wiki/labels.png?c6f85b2b-8545-4647-97dc-65a4cf3e39fe)](https://github.com/Snugug/reparo/wiki/labels.png)
+[![Issue Label Style Guide](https://github.com/Snugug/reparo/wiki/labels.png?3c611045-67b6-4c31-9d56-7ecda2c616df)](https://github.com/Snugug/reparo/wiki/labels.png)
 
 In order to improve organization and tracking of issues, the following labels should be used as described.
 
